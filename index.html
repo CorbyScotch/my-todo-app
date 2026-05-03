@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Brainiac-sama" />
+    <title>TODO-App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main-div">
+      <div class="heading-div">
+        <h1><i class="fas fa-check-circle"></i> My Task</h1>
+        <p id="date">Monday, May 5</p>
+      </div>
+      <div class="sub-heading-div">
+        <input
+          type="text"
+          class="task-input"
+          id="task-input"
+          placeholder="What do you need to do?"
+        />
+        <button class="add-btn" id="add-btn">+</button>
+      </div>
+      <nav class="navigate">
+        <ul>
+          <li class="toggle-tab active" id="all-tab">All</li>
+          <li class="toggle-tab" id="active-tab">Active</li>
+          <li class="toggle-tab" id="completed-tab">Completed</li>
+        </ul>
+      </nav>
+      <div class="content-div" id="content-div">
+        <div class="empty-div" id="empty-div">
+          <i class="fas fa-clipboard-list"></i>
+          <p>No tasks here yet</p>
+        </div>
+        <!-- <div class="task-container" id="task-container">
+          <div class="check-content-div">
+            <input type="checkbox" class="checkbox" />
+            <span>Play Games</span>
+          </div>
+          <button class="fas fa-times close-task" id="close-task"></button>
+        </div> -->
+      </div>
+      <footer class="footer">
+        <span class="item-count" id="item-count">0 items left</span>
+        <button class="clear-btn" id="clear-btn">Clear Completed</button>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

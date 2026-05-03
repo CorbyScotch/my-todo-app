@@ -1,0 +1,260 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.main-div {
+  box-shadow: 0 12px 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  height: 80%;
+  width: 75%;
+  border-radius: 1rem;
+}
+
+.heading-div {
+  background-color: #803bee;
+  color: white;
+  padding: 1.5rem 2rem;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.sub-heading-div {
+  display: flex;
+  padding: 1.5rem 2rem;
+  background-color: #f1f0f0;
+}
+
+.task-input {
+  flex: 1;
+  height: 60px;
+  border-radius: 0.5rem;
+  border: 2px solid #dbd8d8;
+  padding: 0 1rem;
+  margin-right: 1rem;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.task-input::placeholder {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #9c9a9a;
+}
+
+.task-input:focus {
+  outline: none;
+  border: 2px solid #803bee;
+}
+
+.add-btn {
+  width: 60px;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  border: none;
+  background-color: #803bee;
+  color: #eee;
+  font-size: 2rem;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #8f54ee;
+}
+
+.navigate {
+  display: flex;
+  border-bottom: 2px solid #dbd8d8;
+}
+
+.navigate ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  padding: 1rem 2rem;
+}
+
+.navigate ul li {
+  padding: 0.3rem;
+  margin: 0 1rem;
+  font-size: 1.5rem;
+  color: #9c9a9a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navigate ul li:hover {
+  color: #803bee;
+}
+
+.active {
+  border-bottom: 3px solid #803bee;
+}
+
+.content-div {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  /* justify-content: center; */
+  height: 46%;
+  max-height: 350px;
+  overflow-y: auto;
+  border-bottom: 2px solid #dbd8d8;
+}
+
+.empty-div {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  font-size: 3.5rem;
+  color: #9c9a9a;
+  display: none;
+}
+
+.empty-div p {
+  font-size: 1.4rem;
+}
+
+footer {
+  background-color: #f1f0f0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  font-size: 1.2rem;
+  color: #9c9a9a;
+  font-weight: 600;
+}
+
+.clear-btn {
+  border: none;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #696969;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.clear-btn:hover {
+  color: #db4646;
+}
+
+.task-container {
+  /* border: solid; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.5rem;
+  margin: 0.2rem 0;
+  transition: all 0.3s ease;
+}
+
+.check-content-div {
+  /* border: solid; */
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  padding: 0.6rem 2rem;
+  /* margin: 0.3rem 0; */
+  transition: all 0.3s ease;
+}
+
+.task-container:hover {
+  background-color: #f3f0f0;
+}
+
+.checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 25px;
+  height: 25px;
+  border: 2px solid #b8b6b6;
+  align-self: center;
+  margin-right: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0; /*prevent the btn from shrinking*/
+}
+
+.checkbox:checked {
+  background-color: #32c532;
+  border-color: #32c532;
+}
+
+.checkbox:checked::after {
+  content: "\2714";
+  position: absolute;
+}
+
+.checkbox:checked + span {
+  text-decoration: line-through;
+}
+
+.close-task {
+  margin-right: 2rem;
+  width: 20px;
+  background-color: #f3f0f0;
+  color: #9c9a9a;
+  border: none;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+.close-task:hover {
+  color: #db4646;
+}
+
+.task-container:hover .close-task {
+  visibility: visible;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 13px;
+  }
+  .checkbox {
+    height: 18px;
+    width: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 11px;
+  }
+
+  .add-btn,
+  .task-input {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 370px) {
+  html {
+    font-size: 10px;
+  }
+}
